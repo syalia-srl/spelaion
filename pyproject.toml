@@ -29,7 +29,7 @@ dependencies = [
     "tree-sitter>=0.24.0",
     "tree-sitter-bash>=0.23.0",
     "uvicorn>=0.31.1",
-    "wasmtime>=50.0.1,<51",
+    "wasmtime>=50.0.1,<52",
 ]
 
 [project.urls]
