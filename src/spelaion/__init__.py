@@ -1,6 +1,6 @@
 """spelaion: a bash for agents, run from Python, with nothing real behind it."""
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 import logging
 from typing import TYPE_CHECKING, Any

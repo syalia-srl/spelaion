@@ -15,7 +15,7 @@ spelaion began as a copy of agentsh by Mayflower GmbH (MIT); see [LICENSES/agent
 ## Install
 
 ```bash
-uv add git+https://github.com/syalia-srl/spelaion@v0.1.0
+uv add git+https://github.com/syalia-srl/spelaion@v0.1.1
 ```
 
 It needs Python 3.11 or later and is tested on Linux. `python` inside a sandbox runs CPython compiled to WASI, which is not in the wheel: the first sandbox made with `python=True` downloads it (about 14 MB, pinned by sha256) and prepares it in a cache folder (`$SPELAION_CACHE`, else `$XDG_CACHE_HOME/spelaion`, else `~/.cache/spelaion`). `spelaion fetch-python` does the same ahead of time.

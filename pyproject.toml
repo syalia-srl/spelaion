@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "spelaion"
-version = "0.1.0"
+version = "0.1.1"
 description = "A bash for agents, run from Python, with nothing real behind it"
 readme = "README.md"
 license = {text = "MIT"}
@@ -29,7 +29,7 @@ dependencies = [
     "tree-sitter>=0.24.0",
     "tree-sitter-bash>=0.23.0",
     "uvicorn>=0.31.1",
-    "wasmtime>=50.0.1,<51",
+    "wasmtime>=51.0.0,<52",
 ]
 
 [project.urls]

@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 — 2026-12-14
 
 ### Fixed
 
@@ -25,7 +25,7 @@
 
 ### Changed
 
-- `mcp` may be any 2.x from 2.3; `wasmtime` stays below 51.
+- `mcp` may be any 2.x from 2.3; `wasmtime` 51 is supported.
 
 ## 0.1.0 — 2026-11-08
 
